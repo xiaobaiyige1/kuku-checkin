@@ -16,7 +16,7 @@ jobs:
       - name: 拉取签到源码仓库
         uses: actions/checkout@v4
         with:
-          repository: haochihc/kukuai-daily-checkin
+          repository: xiaobaiyige/kukuai-daily-checkin
           path: kukuai-daily-checkin
 
       - name: 配置 Python
